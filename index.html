@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#78639a">
+  <title>Almina'ya küçük bir mektup 🌻</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sparkles" aria-hidden="true">
+    <i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i><i>·</i><i>✧</i>
+  </div>
+
+  <svg class="sunflower flower-left" viewBox="0 0 180 240" aria-hidden="true">
+    <g transform="translate(90 90)">
+      <g fill="#e8c875">
+        <ellipse cy="-48" rx="13" ry="35"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(45)"/>
+        <ellipse cy="-48" rx="13" ry="35" transform="rotate(90)"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(135)"/>
+        <ellipse cy="-48" rx="13" ry="35" transform="rotate(180)"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(225)"/>
+        <ellipse cy="-48" rx="13" ry="35" transform="rotate(270)"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(315)"/>
+      </g><circle r="25" fill="#79512f"/><circle r="18" fill="#95643a"/>
+    </g>
+    <path d="M90 116 Q80 175 91 235" fill="none" stroke="#71816a" stroke-width="5"/>
+    <path d="M88 170 Q35 132 27 170 Q54 197 88 170" fill="#87977a"/>
+  </svg>
+  <svg class="sunflower flower-right" viewBox="0 0 180 240" aria-hidden="true">
+    <g transform="translate(90 90)">
+      <g fill="#e8c875">
+        <ellipse cy="-48" rx="13" ry="35"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(45)"/>
+        <ellipse cy="-48" rx="13" ry="35" transform="rotate(90)"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(135)"/>
+        <ellipse cy="-48" rx="13" ry="35" transform="rotate(180)"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(225)"/>
+        <ellipse cy="-48" rx="13" ry="35" transform="rotate(270)"/><ellipse cy="-48" rx="13" ry="35" transform="rotate(315)"/>
+      </g><circle r="25" fill="#79512f"/><circle r="18" fill="#95643a"/>
+    </g>
+    <path d="M90 116 Q100 175 89 235" fill="none" stroke="#71816a" stroke-width="5"/>
+    <path d="M92 170 Q145 132 153 170 Q126 197 92 170" fill="#87977a"/>
+  </svg>
+
+  <main class="scene">
+    <section class="intro" id="intro">
+      <p class="eyebrow">KÜÇÜK BİR NOT, İÇTEN BİR ÖZÜR</p>
+      <h1>Almina'ya <span>🌻</span></h1>
+      <p class="subtitle">Bazen birkaç kelimeyi doğru yerden söylemek gerekir.</p>
+
+      <button class="envelope-button" id="openLetter" aria-label="Almina'nın mektubunu aç">
+        <span class="envelope-glow"></span>
+        <span class="envelope" id="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter-peek"></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">A</span>
+        </span>
+        <span class="tap-hint">Mektubu açmak için dokun</span>
+      </button>
+      <p class="small-note">Senin için, küçük bir ayçiçeği eşliğinde.</p>
+    </section>
+
+    <section class="letter-stage" id="letterStage" aria-hidden="true">
+      <article class="letter-card" id="letterCard">
+        <div class="letter-topline"><span>🌻</span><span>SADECE SANA</span><span>🌻</span></div>
+        <p class="letter-date">İçtenlikle...</p>
+        <h2>Almina'ya,</h2>
+        <div class="letter-body">
+          <p>Bazen insan, karşısındaki kişiyi güldürmek isterken hiç istemediği bir şekilde üzebiliyor. Ben de yaptığım şakayla tam olarak bunu yaptım.</p>
+          <p>Belki benim için o an sadece yersiz bir şakaydı ama seni rahatsız ettiğini ve kırdığını fark ettim. Bunun için gerçekten özür dilerim.</p>
+          <p>Niyetimin kötü olmaması, yaptığım şeyin doğru olduğu anlamına gelmiyor. Bunu biliyorum. Keşke o an biraz daha düşünseydim de seni rahatsız edecek bir şey söylemeseydim.</p>
+          <p>Senden tek isteğim, bunu içtenlikle söylediğimi bilmen. Kendimi haklı çıkarmaya ya da olanı küçümsemeye çalışmıyorum.</p>
+          <p>Bazen kelimeler düşünmeden çıkabiliyor ama bazı insanların gönlünü kırmamak için biraz daha dikkatli olmak gerekiyor. Ben de bundan sonra buna daha çok dikkat edeceğim.</p>
+          <p>Umarım bu küçük mektup yüzünde küçücük de olsa bir tebessüm oluşturur.</p>
+        </div>
+        <p class="signature">Tekrar özür dilerim Almina. <span>🌻</span></p>
+        <div class="letter-footer">Bir tebessüm bırakabilmesi dileğiyle</div>
+      </article>
+      <button class="back-button" id="backButton">← Zarfı tekrar gör</button>
+    </section>
+  </main>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Müziği aç veya kapat" hidden>
+    <span class="music-icon">♫</span><span id="musicLabel">Müzik açık</span>
+  </button>
+  <audio id="backgroundMusic" src="music.mp3" preload="none" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
